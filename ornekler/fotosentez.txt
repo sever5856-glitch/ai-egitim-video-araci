@@ -1,0 +1,6 @@
+# UTF-8 eğitim metni. Her boş satır yeni bir sahne oluşturur.
+Fotosentez, bitkilerin güneş ışığını kullanarak kendi besinlerini üretme sürecidir.
+
+Bitkiler yapraklarındaki klorofil sayesinde ışık enerjisini yakalar. Köklerden alınan su ve havadaki karbondioksit bu süreçte kullanılır.
+
+Sonuçta bitki şeker üretir ve oksijen açığa çıkar. Fotosentez, canlılar için besin ve atmosfer için oksijen kaynağıdır.
